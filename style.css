@@ -1,0 +1,78 @@
+body {
+    margin:0;
+    font-family: Arial;
+    background:#e5ddd5;
+}
+
+/* Header WhatsApp */
+.whatsapp-header {
+    background:#075E54;
+    color:white;
+    padding:15px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo {
+    width:45px;
+    border-radius:50%;
+}
+
+/* Slider */
+.slider {
+    width:100%;
+    height:200px;
+    overflow:hidden;
+    position:relative;
+}
+
+.slide {
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    display:none;
+}
+
+.slide.active {
+    display:block;
+}
+
+/* Accordéon */
+.accordion {
+    padding:10px;
+}
+
+.accordion-btn {
+    width:100%;
+    padding:15px;
+    margin-top:8px;
+    border:none;
+    background:white;
+    font-size:17px;
+    text-align:left;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.accordion-content {
+    display:none;
+    background:#dcf8c6;
+    padding:15px;
+    border-radius:10px;
+    margin-top:5px;
+}
+
+/* Boutons */
+.btn {
+    display:inline-block;
+    padding:10px 15px;
+    margin-top:10px;
+    border-radius:8px;
+    text-decoration:none;
+    color:white;
+}
+
+.whatsapp { background:#25D366; }
+.facebook { background:#1877F2; }
+.paypal { background:#003087; }
